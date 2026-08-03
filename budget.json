@@ -1,0 +1,205 @@
+[
+    {
+        "Date": "30/05/2026",
+        "Libellé": "Cadeau maman",
+        "Compte": "Courant BP",
+        "Montant": "-45,98€",
+        "Catégorie": "anniv"
+    },
+    {
+        "Date": "07/06/2026",
+        "Libellé": "Retrait",
+        "Compte": "Courant BP",
+        "Montant": "-50,00€",
+        "Catégorie": "retrait"
+    },
+    {
+        "Date": "15/05/2026",
+        "Libellé": "Cadeau papa",
+        "Compte": "Courant BP",
+        "Montant": "-19,50€",
+        "Catégorie": "anniv"
+    },
+    {
+        "Date": "02/06/2026",
+        "Libellé": "Courses",
+        "Compte": "Courant BP",
+        "Montant": "-6,81€",
+        "Catégorie": "nourriture"
+    },
+    {
+        "Date": "04/06/2026",
+        "Libellé": "Courses",
+        "Compte": "Courant BP",
+        "Montant": "-2,99€",
+        "Catégorie": "menage"
+    },
+    {
+        "Date": "04/06/2026",
+        "Libellé": "Courses",
+        "Compte": "Courant BP",
+        "Montant": "-14,98€",
+        "Catégorie": "nourriture"
+    },
+    {
+        "Date": "13/06/2026",
+        "Libellé": "Virement",
+        "Compte": "Epargne BP",
+        "Montant": "-50,00€",
+        "Catégorie": "virement"
+    },
+    {
+        "Date": "13/06/2026",
+        "Libellé": "Virement",
+        "Compte": "Courant BP",
+        "Montant": "+50,00€",
+        "Catégorie": "virement"
+    },
+    {
+        "Date": "15/06/2026",
+        "Libellé": "Americain",
+        "Compte": "Courant BP",
+        "Montant": "-3,50€",
+        "Catégorie": "nourriture"
+    },
+    {
+        "Date": "15/06/2026",
+        "Libellé": "Loyer",
+        "Compte": "Courant BP",
+        "Montant": "-337,00€",
+        "Catégorie": "loyer"
+    },
+    {
+        "Date": "17/06/2026",
+        "Libellé": "Prelevement Prudence Creole",
+        "Compte": "Courant BP",
+        "Montant": "-4,17€",
+        "Catégorie": "assurance"
+    },
+    {
+        "Date": "18/06/2026",
+        "Libellé": "Virement",
+        "Compte": "Epargne BP",
+        "Montant": "-150,00€",
+        "Catégorie": "virement"
+    },
+    {
+        "Date": "18/06/2026",
+        "Libellé": "Virement",
+        "Compte": "Courant BP",
+        "Montant": "+150,00€",
+        "Catégorie": "virement"
+    },
+    {
+        "Date": "18/06/2026",
+        "Libellé": "Courses - nourriture",
+        "Compte": "Courant BP",
+        "Montant": "-7,68",
+        "Catégorie": "nourriture"
+    },
+    {
+        "Date": "18/06/2026",
+        "Libellé": "Courses - hygiène",
+        "Compte": "Courant BP",
+        "Montant": "-17,23",
+        "Catégorie": "hygiene"
+    },
+    {
+        "Date": "04/07/2026",
+        "Libellé": "Courses pr parents",
+        "Compte": "Courant BP",
+        "Montant": "-16,94€",
+        "Catégorie": "nourriture"
+    },
+    {
+        "Date": "26/06/2026",
+        "Libellé": "Raclette",
+        "Compte": "Courant BP",
+        "Montant": "-9,93€",
+        "Catégorie": "nourriture"
+    },
+    {
+        "Date": "03/07/2026",
+        "Libellé": "Materiel nettoyage",
+        "Compte": "Courant BP",
+        "Montant": "-2,99€",
+        "Catégorie": "menage"
+    },
+    {
+        "Date": "12/06/2026",
+        "Libellé": "Americain",
+        "Compte": "Courant BP",
+        "Montant": "-3,50€",
+        "Catégorie": "nourriture"
+    },
+    {
+        "Date": "20/06/2026",
+        "Libellé": "Support moteur",
+        "Compte": "Courant BP",
+        "Montant": "-23,90€",
+        "Catégorie": "voiture"
+    },
+    {
+        "Date": "27/06/2026",
+        "Libellé": "Essence",
+        "Compte": "Courant BP",
+        "Montant": "-20,00€",
+        "Catégorie": "voiture"
+    },
+    {
+        "Date": "20/06/2026",
+        "Libellé": "Courses",
+        "Compte": "Courant BP",
+        "Montant": "-40,11€",
+        "Catégorie": "nourriture"
+    },
+    {
+        "Date": "03/07/2026",
+        "Libellé": "Tacos",
+        "Compte": "Courant BP",
+        "Montant": "-7,99€",
+        "Catégorie": "nourriture"
+    },
+    {
+        "Date": "18/07/2026",
+        "Libellé": "Courses pr parents",
+        "Compte": "Courant BP",
+        "Montant": "-14,20€",
+        "Catégorie": "nourriture"
+    },
+    {
+        "Date": "17/07/2026",
+        "Libellé": "Prelevement Prudence Creole",
+        "Compte": "Courant BP",
+        "Montant": "-4,17€",
+        "Catégorie": "assurance"
+    },
+    {
+        "Date": "18/07/2026",
+        "Libellé": "Loyer",
+        "Compte": "Courant BP",
+        "Montant": "-172,00€",
+        "Catégorie": "loyer"
+    },
+    {
+        "Date": "18/07/2026",
+        "Libellé": "Virement",
+        "Compte": "Epargne BP",
+        "Montant": "-200,00€",
+        "Catégorie": "virement"
+    },
+    {
+        "Date": "18/07/2026",
+        "Libellé": "Virement",
+        "Compte": "Courant BP",
+        "Montant": "+200,00€",
+        "Catégorie": "virement"
+    },
+    {
+        "Date": "",
+        "Libellé": "",
+        "Compte": "",
+        "Montant": "",
+        "Catégorie": ""
+    }
+]

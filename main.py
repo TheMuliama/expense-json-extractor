@@ -4,6 +4,7 @@ date: 23/07/2026
 description: This code was made to extract expense data present in a table in a vimwiki markdown file
 and store it in json for further analysis. 
 """
+import json
 
 def extract_vim_tabs(file):
     
@@ -55,8 +56,19 @@ def vim_tab_to_matrice(vimTab):
 
     return(matrTab)
 
+def matrice_tab_to_json(matrTab):
+    dictList = []
+    headers = matrTab.pop(0)
+
+    for row in matrTab:
+        dictList.append(dict(zip(headers,row)))
+    
+    with open("budget.json", "w", encoding="utf-8") as file:
+        # json.dump() prend l'objet Python et l'écrit dans le fichier
+        json.dump(dictList, file, indent=4, ensure_ascii=False)
 
 
 if __name__ == "__main__":
     vimTab = extract_vim_tabs("budjet.md")[0]
-    print(vim_tab_to_matrice(vimTab))
+    matrTab = (vim_tab_to_matrice(vimTab))
+    matrice_tab_to_json(matrTab)
