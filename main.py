@@ -36,28 +36,27 @@ def extract_vim_tabs(file):
 
 
 
-def vim_tab_to_matrice(file):
-    
-    startLine = 0
-    
-    with open(file, "r") as f:
-        content = f.read()
+def vim_tab_to_matrice(vimTab):
         
-    lines = content.split("\n")
+    matrTab = []
+    lines = vimTab.split("\n")
 
     for line in lines:
-        if line.startswith("| Date"):
-            startLine = lines.index(line)
+         
+        elements = line.split("|")
+        elements = elements[1:-1]
     
-    elements = lines[startLine].split("|")
-    elements = elements[1:-1]
+        for element in elements:
+            elements[elements.index(element)] = element.strip()
+        
+        matrTab.append(elements)
     
-    for element in elements:
-        elements[elements.index(element)] = element.strip()
-    
-    print(elements)
+    matrTab.pop(1)
+
+    return(matrTab)
 
 
 
 if __name__ == "__main__":
-    print(extract_vim_tabs("budjet.md")[1])
+    vimTab = extract_vim_tabs("budjet.md")[0]
+    print(vim_tab_to_matrice(vimTab))
