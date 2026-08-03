@@ -1,12 +1,22 @@
 """
 title: expense json extractor
 date: 23/07/2026
+author: mlm
 description: This code was made to extract expense data present in a table in a vimwiki markdown file
 and store it in json for further analysis. 
 """
+
 import json
 
-def extract_vim_tabs(file):
+def extract_vim_tabs(file:str) -> list[str]:
+    """Extract vimiwiki tables from markdown vimwiki files. The tables are inside a list as strings.
+
+    Args:
+        file (str): The path of the file from which are extracted the tables.
+
+    Returns:
+        list[str]: A list of tables present in the file. Each table being a string.
+    """
     
     tabs_list = []
     i = 0
@@ -36,11 +46,19 @@ def extract_vim_tabs(file):
     return(tabs_list)
 
 
+def vim_tab_to_matrix(vim_tab: str) -> list[list[str]]:
+    """Transform a text bloc representing a Vimwiki table into a matrix (a list of rows).
 
-def vim_tab_to_matrix(vimTab):
+    Args:
+        vim_tab (str): The table as a string.
+
+    Returns:
+        list[list[str]]: A 2D matrix representing the table where each rows are cleaned.
+    """
+
         
-    matrTab = []
-    lines = vimTab.split("\n")
+    matr_tab = []
+    lines = vim_tab.split("\n")
 
     for line in lines:
          
@@ -50,25 +68,30 @@ def vim_tab_to_matrix(vimTab):
         for element in elements:
             elements[elements.index(element)] = element.strip()
         
-        matrTab.append(elements)
+        matr_tab.append(elements)
     
-    matrTab.pop(1)
+    matr_tab.pop(1)
 
-    return(matrTab)
+    return(matr_tab)
 
-def matrix_tab_to_json(matrTab):
-    dictList = []
-    headers = matrTab.pop(0)
+def matrix_tab_to_json(matr_tab: list[list[str]]) -> None:
+    """Export a 2D matrix representing a Vimwiki table into a JSON file.
 
-    for row in matrTab:
-        dictList.append(dict(zip(headers,row)))
+    Args:
+        matr_tab (list[list[str]]): The table which will be converted into a json as a 2D matrix.
+    """
+    dict_list = []
+    headers = matr_tab.pop(0)
+
+    for row in matr_tab:
+        dict_list.append(dict(zip(headers,row)))
     
     with open("budget.json", "w", encoding="utf-8") as file:
         # json.dump() prend l'objet Python et l'écrit dans le fichier
-        json.dump(dictList, file, indent=4, ensure_ascii=False)
+        json.dump(dict_list, file, indent=4, ensure_ascii=False)
 
 
 if __name__ == "__main__":
-    vimTab = extract_vim_tabs("budjet.md")[0]
-    matrTab = (vim_tab_to_matrix(vimTab))
-    matrix_tab_to_json(matrTab)
+    vim_tab = extract_vim_tabs("budjet.md")[0]
+    matr_tab = (vim_tab_to_matrix(vim_tab))
+    matrix_tab_to_json(matr_tab)
