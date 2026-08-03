@@ -37,7 +37,7 @@ def extract_vim_tabs(file):
 
 
 
-def vim_tab_to_matrice(vimTab):
+def vim_tab_to_matrix(vimTab):
         
     matrTab = []
     lines = vimTab.split("\n")
@@ -56,7 +56,7 @@ def vim_tab_to_matrice(vimTab):
 
     return(matrTab)
 
-def matrice_tab_to_json(matrTab):
+def matrix_tab_to_json(matrTab):
     dictList = []
     headers = matrTab.pop(0)
 
@@ -70,5 +70,5 @@ def matrice_tab_to_json(matrTab):
 
 if __name__ == "__main__":
     vimTab = extract_vim_tabs("budjet.md")[0]
-    matrTab = (vim_tab_to_matrice(vimTab))
-    matrice_tab_to_json(matrTab)
+    matrTab = (vim_tab_to_matrix(vimTab))
+    matrix_tab_to_json(matrTab)
